@@ -14,8 +14,8 @@ const {
 const { spawn } = require("child_process");
 const rustbinConfig = {
   rootDir,
-  binaryName: "shank",
-  binaryCrateName: "shank-cli",
+  binaryName: "cd.()",
+  binaryCrateName: "mvpuknowme-cli",
   libName: "shank",
   dryRun: false,
   cargoToml,
