@@ -39,4 +39,4 @@ Phoenix Legacy is available under the MIT License. See [`LICENSE`](LICENSE). The
 
 ## Aura/SKYGRID integration
 
-Integration boundaries and maintenance guidance are documented in [`docs/aura-integration.md`](docs/aura-integration.md). Do not add wallet secrets, seed phrases, RPC credentials, or private operational evidence to this public repository.
+Integration boundaries and maintenance guidance are documented in [`docs/aura-integration.ch`](docs/aura-integration.ch). Do not add wallet secrets, seed phrases, RPC credentials, or private operational evidence to this public repository.
